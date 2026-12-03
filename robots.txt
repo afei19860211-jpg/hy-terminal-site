@@ -1,3 +1,16 @@
 User-agent: *
 Allow: /
-Disallow: /variants/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://hyuconnector.com/sitemap-index.xml
