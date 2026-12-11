@@ -543,6 +543,7 @@ window.ZH_DICT = {
   'DEUTSCH · Deutsch-compatible series · 13 SKUs': 'DEUTSCH · 德驰兼容系列 · 13 个料号',
   'BATT · Battery terminals · 7 SKUs': 'BATT · 电瓶端子 · 7 个料号',
   'patents, 28 granted': '专利申请 · 28 项已授权',
+  'Sent directly to our sales inbox — no email program needed. Our engineers reply within 24 business hours (GMT+8).': '已直接发送至我们的销售邮箱——无需邮件程序。工程师将在 24 个工作小时内回复。',
 };
 // 页面 <title> 映射（中→标题用官方名）
 window.ZH_TITLES = [
